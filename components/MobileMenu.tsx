@@ -15,7 +15,6 @@ export default function MobileMenu() {
   const links = [
     { name: "Services", href: "#services" },
     { name: "About", href: "#about" },
-    { name: "Our Story", href: "#story" },
     { name: "Partners", href: "#partners" },
     { name: "Pricing", href: "#pricing" },
     { name: "Reviews", href: "#reviews" },

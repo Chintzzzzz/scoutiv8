@@ -129,7 +129,6 @@ export default function Home() {
             {[
               { name: "Services", href: "#services" },
               { name: "About", href: "#about" },
-              { name: "Our Story", href: "#story" },
               { name: "Partners", href: "#partners" },
               { name: "Pricing", href: "#pricing" },
               { name: "Reviews", href: "#reviews" },
@@ -401,74 +400,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* === OUR STORY (FOUNDER) === */}
-<section id="story" className=" py-24 bg-linear-to-b from-[#0a0a0a] via-[#1a1a1a] to-[#0a0a0a]">
-  
-  {/* Header */}
-  <AnimatedHeader className={`${afacad.className} mb-8`}>
-    Our Story...
-  </AnimatedHeader>
-
-  <div className="container mx-auto px-6">
-    
-    {/* Outer Box */}
-    <div className="relative max-w-5xl mx-auto bg-linear-to-br from-[#111111] via-[#151515] to-[#0a0a0a] border border-white/10 rounded-2xl p-8 md:p-12 overflow-hidden">
       
-      <div className="grid md:grid-cols-2 gap-12 items-center">
-        
-        {/* Image */}
-        <div className="relative flex justify-center ">
-          <a
-            href="https://linkedin.com/in/PAUL_LINKEDIN"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="relative block w-[80%] md:w-[90%] lg:w-[85%] group"
-          >
-            <Image
-              src="/Images/founder.jpeg"
-              alt="Founder"
-              width={500}
-              height={500}
-              className="rounded-xl object-cover w-full transition duration-500 group-hover:scale-[1.03]"
-            />
-
-            {/* Overlays */}
-            <div className="absolute inset-0 rounded-xl bg-black/40"></div>
-            <div className="absolute inset-0 rounded-xl bg-[#daba0b]/10 mix-blend-overlay"></div>
-
-            {/* Hover CTA */}
-            <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
-              <span className="text-white text-sm font-medium bg-black/60 px-4 py-2 rounded-full border border-white/10 backdrop-blur-sm">
-                View LinkedIn ↗
-              </span>
-            </div>
-          </a>
-        </div>
-
-        {/* Content */}
-        <div>
-          <p className="text-white/70 leading-[1.7] md:leading-[1.9] text-[15px] md:text-[16px] lg:text-[14px] max-w-150">
-            I have spent over 40 years in football, playing at both professional and semi-professional levels, with experience spanning grassroots coaching and multiple roles at Partick Thistle FC, including Academy Coach, Pre-Academy Manager, Parent Liaison Officer, and Senior Academy Scout. In April 2023, I was appointed Head of Academy Recruitment at St Mirren FC, and Scoutiv8 was developed from years of experience and a clear vision to better support young players, particularly at grassroots level, in becoming the best version of themselves. I founded Scoutiv8 in late 2025 as a means of using my experience and network to support, mentor, and educate young players and their parents through a holistic approach, combining scouting reports, data-driven physical and tactical analysis, and sports science provision to provide players with a benchmark of their current level and a clear individual training and development plan to work towards their personal goals.
-          </p>
-
-          {/* Signature */}
-          <div className="mt-8">
-            <p className="text-[#daba0b] text-lg font-semibold tracking-wide">
-              Paul Cooper
-            </p>
-            <p className="text-white/50 text-sm tracking-wide">
-              Founder and Head of Player Development
-            </p>
-          </div>
-        </div>
-
-      </div>
-
-      {/* Subtle glow effect */}
-      <div className="absolute -top-20 -right-20 w-72 h-72 bg-[#daba0b]/10 blur-3xl"></div>
-    </div>
-  </div>
-</section>
 
 
 {/* === OUR PARTNERS === */}
