@@ -9,11 +9,11 @@ export default function ReviewsPage() {
       author: "Scott(Sam's Parent)",
     },
     {
-      text: "The professsionalism of the assessments and level of detail in the reports  we've not seen anywhere else. Paul has put together a development plan providing access to specialist sprint coaching (with Sparta Sprint Academy), and technical development  through 1-2-1 sessions with The Finishing Touch. Scoutiv8 have been really good to work with and the advice and guidance Paul and the Team can provide is second to none.",
+      text: "The professionalism of the assessments and level of detail in the reports  we've not seen anywhere else. Paul has put together a development plan providing access to specialist sprint coaching (with Sparta Sprint Academy), and technical development  through 1-2-1 sessions with The Finishing Touch. Scoutiv8 have been really good to work with and the advice and guidance Paul and the Team can provide is second to none.",
       author: "Parent of Harris(Under 13 player)",
     },
     {
-      text: "Wee update on Matthew and his path with Scoutiv8.  First and most importantly he is really enjoying the gym sessions working with Kevin @ Elation and Cammy doing the football technical skills and 1-2-1 sessions.  His game has improved significantly as a result cumulating in a man of the match performance against an academy side last Friday.  He is now attacking the box and having 3-4 shots per game when playing as the 8, and covers every blade of Astro as the 6.  Thanks for your help with him and I would recommend to anyone who believes their son or daughter has potential to team up with Scoutiv8.",
+      text: "Wee update on Matthew and his path with Scoutiv8.  First and most importantly he is really enjoying the gym sessions working with Kevin @ Elation and Cammy doing the football technical skills and 1-2-1 sessions.  His game has improved significantly as a result culminating in a man of the match performance against an academy side last Friday.  He is now attacking the box and having 3-4 shots per game when playing as the 8, and covers every blade of Astro as the 6.  Thanks for your help with him and I would recommend to anyone who believes their son or daughter has potential to team up with Scoutiv8.",
       author: "Parent of Matthew(U16 Player)",
     },
     {

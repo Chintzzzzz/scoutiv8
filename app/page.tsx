@@ -733,7 +733,7 @@ Scoutiv8 has been brilliant in helping us know what my son needs to assist his f
             <div className="mb-12 md:mb-0 w-44 shrink-0">
               <img
                 src="/s8_transparent.png"
-                alt="Scoutivate Logo"
+                alt="Scoutiv8 Logo"
                 className="w-40 md:w-44"  
               />
             </div>
@@ -757,7 +757,7 @@ Scoutiv8 has been brilliant in helping us know what my son needs to assist his f
                 <ul className="space-y-3 text-sm text-gray-300">
                   <li><a href="#about" className="hover:text-white">Who We Are</a></li>
                   <li><a href="#services" className="hover:text-white">Our Approach</a></li>
-                  <li><a href="#" className="hover:text-white">Testimonials</a></li>
+                  <li><a href="#reviews" className="hover:text-white">Testimonials</a></li>
                 </ul>
               </div>
 
@@ -800,7 +800,7 @@ Scoutiv8 has been brilliant in helping us know what my son needs to assist his f
                 <ul className="space-y-2 text-sm text-gray-300">
                   <li><a href="#about" className="hover:text-white">Who We Are</a></li>
                   <li><a href="#services" className="hover:text-white">Our Approach</a></li>
-                  <li><a href="#" className="hover:text-white">Testimonials</a></li>
+                  <li><a href="#reviews" className="hover:text-white">Testimonials</a></li>
                 </ul>
               </div>
             </div>

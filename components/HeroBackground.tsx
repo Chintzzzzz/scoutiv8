@@ -20,7 +20,7 @@ export default function HeroBackground() {
       {backgrounds.map((bg, index) => (
         <div
           key={index}
-          className={`absolute inset-0 bg-center bg-cover transition-opacity duration-[2000ms] ease-in-out ${
+          className={`absolute inset-0 bg-center bg-cover transition-opacity duration-2000ms ease-in-out ${
             index === current ? "opacity-100" : "opacity-0"
           }`}
           style={{ backgroundImage: `url('${bg}')` }}
