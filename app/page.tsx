@@ -607,7 +607,7 @@ Scoutiv8 has been brilliant in helping us know what my son needs to assist his f
       style={{ boxShadow: "6px 6px 0px #daba0b" }}
   >
     <p className="text-lg mb-4 grow">
-      "The professsionalism of the assessments and level of detail in the reports  we've not seen anywhere else. Paul has put together a development plan providing access to specialist sprint coaching (with Sparta Sprint Academy), and technical development  through 1-2-1 sessions with The Finishing Touch. 
+      "The professionalism of the assessments and level of detail in the reports  we've not seen anywhere else. Paul has put together a development plan providing access to specialist sprint coaching (with Sparta Sprint Academy), and technical development  through 1-2-1 sessions with The Finishing Touch. 
        Scoutiv8 have been really good to work with and the advice and guidance Paul and the Team can provide is second to none."     
     </p>
     <p className="font-bold tracking-wide text-[#daba0b]">
@@ -667,7 +667,7 @@ Scoutiv8 has been brilliant in helping us know what my son needs to assist his f
     style={{ boxShadow: "6px 6px 0px #daba0b" }}
   >
     <p className="text-gray-200 mb-4 text-base grow">
-      "The professsionalism of the assessments and level of detail in the reports  we've not seen anywhere else. Paul has put together a development plan providing access to specialist sprint coaching (with Sparta Sprint Academy), and technical development  through 1-2-1 sessions with The Finishing Touch. 
+      "The professionalism of the assessments and level of detail in the reports  we've not seen anywhere else. Paul has put together a development plan providing access to specialist sprint coaching (with Sparta Sprint Academy), and technical development  through 1-2-1 sessions with The Finishing Touch. 
        Scoutiv8 have been really good to work with and the advice and guidance Paul and the Team can provide is second to none."
     </p>
     <p className="font-bold tracking-wide text-[#daba0b] text-sm">
@@ -745,7 +745,7 @@ Scoutiv8 has been brilliant in helping us know what my son needs to assist his f
               <div>
                 <h3 className="text-sm font-semibold mb-4">Services</h3>
                 <ul className="space-y-3 text-sm text-gray-300">
-                  <li><a className="hover:text-white">FA 4 Corner Model Assesment</a></li>
+                  <li><a className="hover:text-white">FA 4 Corner Model Assessment</a></li>
                   <li><a className="hover:text-white">Professional Evaluation</a></li>
                   <li><a className="hover:text-white">1-to-1 Support</a></li>
                 </ul>
@@ -789,7 +789,7 @@ Scoutiv8 has been brilliant in helping us know what my son needs to assist his f
               <div>
                 <h3 className="text-sm font-semibold mb-3">Services</h3>
                 <ul className="space-y-2 text-sm text-gray-300">
-                  <li><a className="hover:text-white">FA 4 Corner Model Assesment</a></li>
+                  <li><a className="hover:text-white">FA 4 Corner Model Assessment</a></li>
                   <li><a className="hover:text-white">Professional Evaluation</a></li>
                   <li><a className="hover:text-white">1-to-1 Support</a></li>
                 </ul>
@@ -826,7 +826,7 @@ Scoutiv8 has been brilliant in helping us know what my son needs to assist his f
 
           {/* BOTTOM */}
           <div className="mt-16 border-t border-gray-700 pt-8 flex flex-col md:flex-row justify-between text-sm text-gray-400">
-            <p>© 2025 Scoutivate</p>
+            <p>© 2025 Scoutiv8</p>
             <div className="flex space-x-6 mt-4 md:mt-0">
               <a href="https://www.instagram.com/scoutiv8?igsh=YWw3amNzcHJnMWc2" className="hover:text-white text-3xl text-white"><FaInstagram /></a>
             </div>
